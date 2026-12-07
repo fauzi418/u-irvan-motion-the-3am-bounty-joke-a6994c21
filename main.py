@@ -4,10 +4,7 @@
 import os
 import tempfile
 
-LINE = (
-    "At 3AM I entered a $2 blind-round bounty for free, then refreshed "
-    "the hidden leaderboard 47 times to confirm I was winning."
-)
+LINE = "It's 3AM, the prize is $2, and I'm refreshing a hidden leaderboard like it owes me rent."
 
 
 def output_dir():
